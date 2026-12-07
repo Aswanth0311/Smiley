@@ -1,27 +1,35 @@
-# Ex07 Smiley Drawing using HTML5 Canvas
+# Ex07 Drawing Application using HTML5 Canvas
 ## Date: 7/12/2026
 ## AIM:
-To design a web application to draw a smiley face using HTML5 Canvas and JavaScript.
+To design and develop a drawing application using HTML Canvas, CSS and JavaScript.
 ## DESIGN STEPS:
 ### Step 1:
-Create an HTML5 web page with a Canvas element for drawing the smiley face.
+Create an HTML page with a Canvas element and a toolbar with Pen, Line, Rectangle, Circle and Erase buttons, a color picker, a width slider, Undo and Clear.
 
 ### Step 2:
-Set the width and height of the Canvas and define its drawing area.
+Use CSS to style the toolbar and canvas and make the layout responsive.
 
 ### Step 3:
-Use JavaScript to obtain the Canvas context and draw the circular face using the arc() method.
+Get the 2D context using getContext('2d') and fill the canvas with white.
 
 ### Step 4:
-Use different colors and drawing methods to create the face, eyes, nose and smiling mouth.
+Handle pointerdown, pointermove and pointerup events to track the mouse or touch position.
 
 ### Step 5:
-Use CSS to create an attractive webpage and properly align the Canvas.
+Draw freehand with lineTo() and stroke(). For shapes, save the canvas with getImageData(), restore it with putImageData() on every move, and draw the line, rect() or arc().
 
 ### Step 6:
+Set strokeStyle from the color picker and lineWidth from the slider. The eraser draws in white.
+
+### Step 7:
+Clear the canvas by refilling it with white and implement Undo using a stack of saved canvas states.
+
+### Step 8:
 Validate the HTML and CSS code and execute the web application in Localhost.
 
 ## PROGRAM
+
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -158,11 +166,12 @@ document.getElementById('undo').addEventListener('click',()=>{
 </body>
 </html>
 
+```
 
 ## OUTPUT
-<img width="1897" height="957" alt="image" src="https://github.com/user-attachments/assets/bb975ded-d4d7-4da9-8601-d70016f3436b" />
 
+<img width="1897" height="957" alt="Screenshot 2026-12-07 085838" src="https://github.com/user-attachments/assets/216a5c1d-d874-4696-97fd-353b98ec69b5" />
 
 
 ## RESULT
-Thus the program for creating Smiley using HTML5 Canvas graphics is successfully executed.
+Thus the drawing application using HTML5 Canvas, CSS and JavaScript was successfully designed and executed.
